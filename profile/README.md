@@ -13,7 +13,7 @@
 ## What we build
 
 - **[Cheato Spoofer](https://chea.to)** - user-mode Windows hardware identity rotation with a signed stock backup and one-step restore.
-- **[PascalVodka](https://github.com/CheatoOfficial/pascalvodka)** - D3D12 Xbox Series layer experiments for Pascal / GTX 10 GPUs: mesh-shader emulation, indirect-light stand-in, MVFG frame generation.
+- **[PascalVodka](https://git.chea.to/cheato/pascalvodka)** - D3D12 Xbox Series layer experiments for Pascal / GTX 10 GPUs: mesh-shader emulation, indirect-light stand-in, MVFG frame generation.
 - **[GTA San Andreas 3DS](https://github.com/CheatoOfficial/gta-san-andreas-3ds-port)** - experimental port to the Old and New Nintendo 3DS. Not playable yet; bring your own disc.
 - **[Tougelike Save Editor](https://github.com/CheatoOfficial/tougelike-save-editor)** - browser save editor, signer and verifier.
 - **[DiscordBatchGIFUploader](https://github.com/CheatoOfficial/DiscordBatchGIFUploader)** - bulk GIF upload and auto-favourite helper for the Discord browser client.
