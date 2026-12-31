@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1180" height="256" viewBox="0 0 1180 256" role="img" aria-label="Featured build: PascalVice">
+  <title>Featured build: PascalVice</title>
+  <defs>
+    <linearGradient id="fbg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#121735"/><stop offset=".55" stop-color="#15102e"/><stop offset="1" stop-color="#2a153f"/></linearGradient>
+    <linearGradient id="fsun" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#ffe9a6"/><stop offset=".45" stop-color="#ff9a7d"/><stop offset="1" stop-color="#ef5ca1"/></linearGradient>
+    <linearGradient id="fchip" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#c4c2ff"/><stop offset=".22" stop-color="#3a3870"/><stop offset=".7" stop-color="#1a1834"/><stop offset="1" stop-color="#6c4796"/></linearGradient>
+    <linearGradient id="fdie" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#262456"/><stop offset="1" stop-color="#743d8d"/></linearGradient>
+    <linearGradient id="fword" x1="0" y1="0" x2="1" y2=".15"><stop stop-color="#c9beff"/><stop offset="1" stop-color="#ff9aaf"/></linearGradient>
+    <radialGradient id="fglow" cx=".5" cy=".5" r=".5"><stop stop-color="#ff8f9f" stop-opacity=".35"/><stop offset="1" stop-color="#ff8f9f" stop-opacity="0"/></radialGradient>
+    <pattern id="fgrid" width="30" height="30" patternUnits="userSpaceOnUse"><path d="M30 0H0v30" fill="none" stroke="#9b87d9" stroke-opacity=".12"/></pattern>
+    <clipPath id="fclip"><rect x="1" y="1" width="1178" height="254" rx="26"/></clipPath>
+    <clipPath id="fsolar"><circle cx="1010" cy="104" r="72"/></clipPath>
+    <clipPath id="fdieclip"><rect x="-52" y="-35" width="104" height="70" rx="6"/></clipPath>
+    <filter id="fsoft" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="12"/></filter>
+    <linearGradient id="fscan" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#9df3ff" stop-opacity="0"/><stop offset=".5" stop-color="#9df3ff" stop-opacity=".55"/><stop offset="1" stop-color="#9df3ff" stop-opacity="0"/></linearGradient>
+    <style>
+      .fl { animation: fl 3.8s ease-in-out infinite; }
+      @keyframes fl { 0%,12% { transform: translateY(-46px); opacity:0; } 22% { opacity:1; } 76% { opacity:1; } 88%,100% { transform: translateY(40px); opacity:0; } }
+      .pu { animation: pu 2.4s ease-in-out infinite; }
+      @keyframes pu { 0%,100% { opacity:.25; } 50% { opacity:1; } }
+    </style>
+  </defs>
+  <g clip-path="url(#fclip)">
+    <rect width="1180" height="256" fill="url(#fbg)"/>
+    <rect x="700" width="480" height="256" fill="url(#fgrid)"/>
+    <circle cx="1010" cy="104" r="220" fill="url(#fglow)"/>
+    <circle cx="1010" cy="104" r="96" fill="none" stroke="#ffb7bc" stroke-opacity=".28" stroke-dasharray="2 8"/>
+    <circle cx="1010" cy="104" r="72" fill="url(#fsun)"/>
+    <g clip-path="url(#fsolar)" stroke="#4c2359"><path d="M930 122h165m-165 10h165m-165 14h165m-165 17h165" stroke-width="4"/></g>
+    <!-- chip -->
+    <g transform="translate(954 142) rotate(-8)">
+      <rect x="-88" y="-63" width="176" height="126" rx="16" fill="#ff8fa8" opacity=".35" filter="url(#fsoft)"/>
+      <rect x="-84" y="-60" width="168" height="120" rx="14" fill="url(#fchip)" stroke="#d5c9ff" stroke-opacity=".8" stroke-width="1.6"/>
+      <rect x="-68" y="-47" width="136" height="94" rx="8" fill="#1b1b38" stroke="#8982c2"/>
+      <rect x="-52" y="-35" width="104" height="70" rx="6" fill="url(#fdie)" stroke="#c18ff3"/>
+      <g clip-path="url(#fdieclip)"><rect class="fl" x="-52" y="-5" width="104" height="10" fill="url(#fscan)"/></g>
+      <path d="M-19-20h12l17 28 18-28h18L16 18H-1z" fill="url(#fword)"/>
+      <g stroke="#ffc49d" stroke-width="2" opacity=".8" stroke-dasharray="2 7"><path d="M-64-68h128M-64 68h128M-92-48v96M92-48v96"/></g>
+    </g>
+    <!-- copy -->
+    <rect x="44" y="34" width="5" height="18" rx="2.5" fill="#70dfed"/>
+    <text x="60" y="48" font-family="'Cascadia Mono',Consolas,'SFMono-Regular',monospace" font-size="12.5" font-weight="700" letter-spacing="2.2" fill="#9be9f2">FEATURED BUILD // FLAGSHIP</text>
+    <text x="42" y="124" font-family="'Segoe UI','Inter','Helvetica Neue',Arial,sans-serif" font-size="68" font-weight="900" letter-spacing="-2.5" fill="#f8f5ff">Pascal<tspan fill="url(#fword)">Vice</tspan></text>
+    <text x="46" y="164" font-family="'Segoe UI','Inter','Helvetica Neue',Arial,sans-serif" font-size="17.5" fill="#d6d2ec">The continuation of PascalVODKA: a Windows D3D12 compatibility layer that keeps</text>
+    <text x="46" y="189" font-family="'Segoe UI','Inter','Helvetica Neue',Arial,sans-serif" font-size="17.5" fill="#d6d2ec">NVIDIA GTX 10 — and increasingly older silicon — playing the supported Xbox Series title.</text>
+    <g font-family="'Cascadia Mono',Consolas,'SFMono-Regular',monospace" font-size="10.5" font-weight="700" letter-spacing="1">
+      <rect x="46" y="208" width="112" height="26" rx="13" fill="#0d1126" stroke="#70dfed" stroke-opacity=".55"/><text x="102" y="225" text-anchor="middle" fill="#9be9f2">WINDOWS 10/11</text>
+      <rect x="166" y="208" width="84" height="26" rx="13" fill="#0d1126" stroke="#c9beff" stroke-opacity=".55"/><text x="208" y="225" text-anchor="middle" fill="#d5cbff">D3D12</text>
+      <rect x="258" y="208" width="74" height="26" rx="13" fill="#0d1126" stroke="#ffb1c4" stroke-opacity=".55"/><text x="295" y="225" text-anchor="middle" fill="#ffc7d4">RUST</text>
+      <rect x="340" y="208" width="98" height="26" rx="13" fill="#0d1126" stroke="#ffcf8a" stroke-opacity=".55"/><text x="389" y="225" text-anchor="middle" fill="#ffe0b5">GPL-3.0</text>
+      <rect x="446" y="208" width="112" height="26" rx="13" fill="#0d1126" stroke="#8ff2cd" stroke-opacity=".55"/><text x="502" y="225" text-anchor="middle" fill="#8ff2cd">RELEASE 0.9.24</text>
+    </g>
+    <g transform="translate(1104 44)">
+      <circle cx="0" cy="0" r="19" fill="#0d1126" stroke="#ffb1c4" stroke-opacity=".65"/>
+      <path d="M-6 6 6-6M-2-6H6V2" fill="none" stroke="#ffc7d4" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+  </g>
+  <rect x="1" y="1" width="1178" height="254" rx="26" fill="none" stroke="#4a477c" stroke-width="1.8"/>
+</svg>
